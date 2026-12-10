@@ -1,0 +1,6 @@
+{
+  "name": "The Longest Drive To You",
+  "description": "An interactive 3D cinematic romantic road trip created by Vizzy for Rajani (Raya).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

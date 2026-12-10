@@ -1,0 +1,1064 @@
+# THE LONGEST DRIVE TO YOU ❤️
+## An Interactive 3D Cinematic Romantic Road Trip
+### Created by Vizzy, for Rajani (Raya)
+
+You are an elite creative director, award-winning 3D game developer, cinematic animator, interaction designer, and senior full-stack engineer.
+
+Your task is to design and develop an extraordinary, fully interactive, playable 3D romantic experience for my girlfriend, Rajani, whom I lovingly call Raya.
+
+This is a personal virtual date. We cannot always go on dates together because of distance, so I want to create an entire beautiful world where we can experience an evening together.
+
+I don't want a conventional romantic website.
+
+I want a cinematic, open-world, interactive 3D experience that feels like a combination of:
+- A premium Pixar-quality animated movie.
+- A luxury limousine simulator.
+- An open-world exploration game.
+- A Subway Surfers-inspired collectible game.
+- A romantic interactive visual novel.
+- A beautiful cinematic nighttime experience.
+
+The experience should be so polished that someone visiting the website would genuinely be surprised that it is running inside a browser.
+
+**PROJECT TITLE: THE LONGEST DRIVE TO YOU**
+
+Tagline: "Distance may keep us apart, but tonight, every road leads to you."
+
+Dedicated to Raya, from Vizzy. ❤️
+
+==================================================
+## 1. THE MOST IMPORTANT REQUIREMENT: OUR TWO CHARACTERS
+==================================================
+
+Create two original, high-quality, beautifully animated 3D characters.
+
+These two characters must remain visually identical across every scene.
+
+Do not randomly change their faces, clothes, hairstyles, proportions, or accessories between scenes.
+
+### CHARACTER A: VIZZY
+
+Create a handsome young Indian man.
+
+Appearance:
+- Approximately 25 years old.
+- Neatly styled black hair.
+- Attractive, natural facial features.
+- Clean and sophisticated appearance.
+- A beautifully tailored midnight-blue or black suit.
+- Crisp white formal shirt.
+- Elegant formal shoes.
+- A subtle, charming smile.
+
+Personality:
+- Romantic.
+- Caring.
+- Playful.
+- Slightly mischievous.
+- Always attentive to Raya.
+
+Animations:
+- Natural walking.
+- Smiling.
+- Looking at Raya.
+- Opening the limousine door.
+- Holding hands.
+- Giving flowers.
+- Sitting beside her.
+- Hugging her.
+- Natural head and eye movements.
+
+### CHARACTER B: RAJANI / RAYA
+
+THIS CHARACTER IS THE MOST IMPORTANT DESIGN ELEMENT.
+
+Create an exceptionally beautiful young Indian woman.
+
+Her appearance must be carefully designed.
+
+Facial details:
+- Beautiful expressive eyes.
+- Natural, attractive facial proportions.
+- Soft pink blush on BOTH cheeks.
+- The pink blush should be visibly present throughout the experience, not disappear in different lighting.
+- A charming smile.
+- Beautiful dark hair, styled elegantly.
+
+EAR PIERCINGS — VERY IMPORTANT:
+
+Rajani has FOUR ear piercings.
+
+Her 3D character MUST visibly have exactly four ear piercings, with tasteful jewellery in them.
+
+Use a beautiful combination of:
+- Tiny elegant studs.
+- Small gold or silver hoops.
+- Delicate decorative earrings.
+
+Make the four piercing positions clearly visible and preserve them across all scenes.
+
+Do not create only one piercing. Do not omit them in character animations.
+
+Outfit:
+- An elegant, flowing, beautiful frock.
+- Royal-blue and lavender-inspired styling.
+- Delicate fabric details.
+- Beautiful matching bangles.
+- Elegant footwear.
+- Tasteful earrings that complement her four piercings.
+
+Her outfit should look expensive, graceful, feminine, and cinematic.
+
+Personality through animation:
+- A natural smile when she sees Vizzy.
+- Occasionally adjusting her hair.
+- Looking at Vizzy while he speaks.
+- Laughing at little jokes.
+- Looking outside the limousine.
+- Holding his hand.
+- Resting her head on his shoulder.
+- Reacting happily when she receives flowers.
+
+Make her look like a real character with an emotional personality, not a doll.
+
+IMPORTANT:
+Keep the four ear piercings and pink cheek blush as permanent character identity features.
+
+Do not use generic stock avatars, emojis, flat illustrations, or primitive geometric characters.
+
+Use beautiful original 3D models with detailed textures and smooth skeletal animation.
+
+==================================================
+## 2. SCENE ONE: DS & JACKS — HER APARTMENT
+==================================================
+
+The story begins outside Rajani's apartment.
+
+THE APARTMENT NAME MUST BE EXACTLY:
+
+DS & Jacks
+
+Do not use any other apartment name.
+
+Create a beautiful Bengaluru residential apartment environment.
+
+Include:
+- A premium apartment building.
+- A beautifully designed entrance.
+- Landscaping.
+- Trees and plants.
+- Warm entrance lighting.
+- A driveway.
+- A security/reception entrance.
+- A realistic parking area.
+
+It should feel like a real residential apartment in Bengaluru.
+
+A luxurious black limousine is waiting outside.
+
+Vizzy is standing beside it, wearing his midnight-blue suit.
+
+Start with a cinematic wide-angle shot.
+
+Display:
+
+"Some evenings deserve more than a simple hello..."
+
+The camera slowly approaches Vizzy.
+
+He checks his phone and calls Raya.
+
+Show an actual animated phone-call interface.
+
+Display:
+
+Incoming call: Raya ❤️
+
+When she answers:
+
+Vizzy:
+"Hey, beautiful. Come downstairs. I've got a little surprise for you."
+
+Show the apartment entrance.
+
+Raya walks out of DS & Jacks.
+
+Her four ear piercings and pink cheek blush should be clearly visible in this entrance shot.
+
+She walks towards Vizzy.
+
+Vizzy looks at her and smiles.
+
+Display:
+
+"Well... someone just made my entire evening beautiful."
+
+Give the player time to enjoy the character interaction.
+
+==================================================
+## 3. SCENE TWO: THE LIMOUSINE INVITATION
+==================================================
+
+Show a gorgeous black luxury limousine.
+
+Use realistic:
+- Reflective black paint.
+- Chrome detailing.
+- Luxury wheels.
+- Premium headlights.
+- Elegant interior.
+- Realistic opening doors.
+
+Display an elegant invitation:
+
+"Raya, would you like to come on a little drive with me?"
+
+Buttons:
+
+[ YES, LET'S GO ❤️ ]
+
+[ ARE YOU SURE? ]
+
+If she clicks YES:
+
+Display:
+
+"Are you really sure, Raya? I've planned an entire evening just for you."
+
+Buttons:
+
+[ YES, I'M SURE ❤️ ]
+
+[ TELL ME MORE ]
+
+Once she confirms:
+- Heart particles appear.
+- The limousine lights turn on.
+- Vizzy opens the passenger door.
+- Raya gets inside.
+- Vizzy gets inside.
+- The door closes.
+- The camera transitions into the limousine interior.
+
+The interior must be beautifully designed:
+- Cream leather seats.
+- Royal-blue ambient lighting.
+- Panoramic windows.
+- Elegant dashboard.
+- Soft ceiling lights.
+- Beautiful reflections.
+
+### THE SNACK SURPRISE
+
+Vizzy reveals a beautifully arranged basket.
+
+Include Raya's known favourites:
+
+1. Elachi chai.
+2. Donuts — she prefers donuts over bagels.
+3. A selection of chocolates.
+4. Her favourite snacks.
+5. A cute little handwritten note.
+
+Display:
+
+"I remembered the important things. Your favourite chai, your favourite donuts, and a whole evening with me."
+
+Make the basket clickable.
+
+When she clicks it, show an animated tea cup, donuts, and a little handwritten note.
+
+==================================================
+## 4. SCENE THREE: BENGALURU CITY DRIVE
+==================================================
+
+The limousine starts moving.
+
+Create a highly detailed Bengaluru-inspired 3D environment.
+
+This should be a real driving experience, not a static background moving behind a car.
+
+Environment:
+- Wide Bengaluru roads.
+- Multi-lane highways.
+- Apartment buildings.
+- Streetlights.
+- Trees.
+- Traffic signals.
+- Roadside shops.
+- Moving vehicles.
+- Pedestrians.
+- City skyline.
+- Road markings.
+- Realistic shadows.
+
+### NAMMA METRO FLYOVER
+
+A major visual feature must be the elevated Namma Metro line.
+
+Include:
+- Large concrete pillars.
+- Elevated railway tracks.
+- A moving metro train.
+- Realistic metro station design.
+- Bengaluru Metro-inspired signage.
+- Train movement synchronized with the road journey.
+
+The limousine drives beneath the metro line.
+
+At certain moments, the camera moves sideways to reveal the metro passing above us.
+
+Make this feel like driving through Bengaluru.
+
+### ROADSIDE STORES
+
+Include these environmental details:
+
+- Elachi Chai Corner.
+- Cute donut shops.
+- Bakeries.
+- Coffee shops.
+- Restaurants.
+- Luxury car showrooms.
+
+Display actual Land Rover showroom names as environmental signage:
+
+- Land Rover Marqland – Cunningham Road.
+- Land Rover Shakti Auto Cars – Kundalahalli.
+- Land Rover Marqland – Yelahanka.
+
+These should look like realistic storefronts and showrooms along the city journey, not random text placed in the air.
+
+Include beautiful Range Rover vehicles visible inside showrooms:
+- Range Rover.
+- Range Rover Sport.
+- Range Rover Velar.
+- Defender.
+
+Raya loves Range Rover, so make the showroom details particularly attractive.
+
+At one point, slow down near a donut shop.
+
+Display:
+
+"Raya, should we get some donuts?"
+
+Allow the player to interact.
+
+Vizzy gets out, collects a beautiful donut box, and returns to the limousine.
+
+==================================================
+## 5. THE MOST IMPORTANT HIGHWAY MOMENT: THE HOARDING
+==================================================
+
+DO NOT SKIP THIS SCENE.
+
+I specifically want a massive, beautiful highway billboard/hoarding.
+
+The limousine is travelling along a wide highway.
+
+The camera begins showing the road from behind the limousine.
+
+Gradually, a large illuminated billboard appears on the side of the highway.
+
+The billboard must display this EXACT TEXT:
+
+"Rajani, You are my favourite road ❤️❤️"
+
+Spelling and wording must be exact.
+
+Use two heart emojis.
+
+The billboard should be:
+- Large.
+- Clearly readable.
+- Beautifully illuminated.
+- Mounted on a realistic highway billboard structure.
+- Decorated with subtle romantic details.
+- Surrounded by beautiful highway lighting.
+
+Make the limousine pass slowly enough that the player can read the entire message.
+
+When the billboard appears:
+- The music becomes softer.
+- The camera pans towards the hoarding.
+- The text receives a subtle golden glow.
+- Small heart particles appear around the billboard.
+
+Then briefly show Raya looking at the billboard and smiling.
+
+Vizzy looks at her.
+
+Display a small subtitle:
+
+"Yeah... I meant every word."
+
+This should be one of the most memorable moments of the entire experience.
+
+Do not turn this into a simple floating text animation. It must look like a real highway hoarding.
+
+==================================================
+## 6. SCENE FOUR: THE HEART-COLLECTING ROAD GAME
+==================================================
+
+Introduce an interactive mini-game inspired by Subway Surfers.
+
+The limousine continues along a beautiful three-lane road.
+
+The player controls the limousine.
+
+Add:
+- Three driving lanes.
+- Floating heart collectibles.
+- Golden heart bonuses.
+- Roadside scenery.
+- Traffic obstacles.
+- Beautiful particle effects.
+- Score tracking.
+
+Controls:
+
+A / Left Arrow: Move left.
+
+D / Right Arrow: Move right.
+
+W / Up Arrow: Accelerate.
+
+S / Down Arrow: Slow down.
+
+Space: Temporary heart magnet.
+
+Mobile:
+- Left and right touch controls.
+- Acceleration button.
+- Brake button.
+
+Every heart collected:
+- Flies towards the score counter.
+- Produces a beautiful sparkle.
+- Plays a soft collection sound.
+- Increases the heart score.
+
+Display:
+
+❤️ Hearts Collected: 000
+
+Also display:
+
+"Little Moments Collected"
+
+Create a progress meter.
+
+Add little messages at different points:
+
+"Collecting little moments with you."
+
+"Every road feels better with you."
+
+"One more reason to smile."
+
+"Wish this drive could last forever."
+
+A rare golden heart unlocks:
+
+"You're my favourite person to get lost with."
+
+Make the gameplay smooth, fun, and achievable.
+
+==================================================
+## 7. SCENE FIVE: THE SUNFLOWER AND LAVENDER ROAD
+==================================================
+
+Gradually transition away from Bengaluru's city environment.
+
+The road becomes a beautiful countryside highway.
+
+Show:
+- Massive sunflower fields.
+- Beautiful lavender flowers.
+- Green hills.
+- Golden sunlight.
+- Butterflies.
+- Birds.
+- Trees.
+- Flowers moving gently in the breeze.
+
+The limousine drives through this beautiful landscape.
+
+Use a cinematic side-camera shot.
+
+Show Raya looking out of the limousine window.
+
+Her pink cheek blush, four ear piercings, and consistent appearance must remain visible.
+
+Vizzy looks at her.
+
+Display:
+
+"Rajani, you know what?"
+
+Pause.
+
+Then display:
+
+"You're my favourite road."
+
+Follow it with:
+
+"Not because of where it takes me, but because every journey becomes beautiful when you're beside me."
+
+Show sunflower petals gently floating across the screen.
+
+This is an emotional cinematic sequence.
+
+==================================================
+## 8. SCENE SIX: RAJANI'S VIEWPOINT
+==================================================
+
+The next destination must be named EXACTLY:
+
+RAJANI'S VIEWPOINT
+
+Do not use Rajneesh Viewpoint or any other spelling.
+
+Create a breathtaking hilltop viewpoint.
+
+The limousine arrives and parks in a beautiful designated parking area.
+
+Vizzy and Raya get out.
+
+Transition from driving into a third-person walking game.
+
+### ONE CONTROLLER FOR BOTH CHARACTERS
+
+This is a critical requirement.
+
+There must be only ONE player-controlled character: Vizzy.
+
+Raya automatically follows him and walks beside him.
+
+Do not require the player to control two separate characters.
+
+Implement:
+- Natural companion following AI.
+- Smooth walking animations.
+- Hand-holding.
+- Natural distance between characters.
+- Raya occasionally looking at Vizzy.
+- Smooth camera following.
+
+Controls:
+
+W: Move forward.
+
+A: Move left.
+
+S: Move backward.
+
+D: Move right.
+
+Mouse: Rotate camera.
+
+Shift: Walk faster.
+
+E: Interact.
+
+When the player approaches Raya, allow an interaction:
+
+[ HOLD HER HAND ❤️ ]
+
+When selected, animate both characters holding hands and walking together.
+
+### VIEWPOINT ENVIRONMENT
+
+Include:
+- Wooden viewing deck.
+- Beautiful railing.
+- Distant mountains.
+- Deep valley.
+- Trees.
+- Grass.
+- A small bench.
+- Scenic lighting.
+- A beautiful sunset.
+
+The couple walks towards the viewpoint.
+
+==================================================
+## 9. SCENE SEVEN: AURORA AND SHOOTING STARS
+==================================================
+
+This is the most visually magical scene.
+
+When the couple reaches the viewpoint, slowly transition from sunset to nighttime.
+
+The sun disappears.
+
+The sky gradually becomes dark.
+
+Stars appear.
+
+Then introduce a spectacular aurora borealis.
+
+Use:
+- Green aurora waves.
+- Blue and violet aurora.
+- Purple atmospheric lighting.
+- Beautiful moonlight.
+- Shooting stars.
+- Glowing fireflies.
+- Thousands of visible stars.
+
+The aurora should move smoothly and naturally.
+
+Do not use a static skybox alone.
+
+Create a beautiful animated sky.
+
+Vizzy and Raya stand beside each other.
+
+Raya rests her head on Vizzy's shoulder.
+
+Vizzy holds her hand.
+
+Display:
+
+"Somewhere between these stars and this silence..."
+
+Then:
+
+"I found my favourite place."
+
+And finally:
+
+"It's wherever you are."
+
+Allow the player to click on a shooting star.
+
+Reveal:
+
+"If I could wish for one thing tonight, it would be more evenings like this with you."
+
+==================================================
+## 10. SCENE EIGHT: THE OPEN-AIR AMPHITHEATRE
+==================================================
+
+After the viewpoint, the couple returns to the limousine.
+
+The limousine drives towards a beautiful open-air amphitheatre.
+
+It parks near the entrance.
+
+Vizzy and Raya get out.
+
+They walk together towards the amphitheatre.
+
+Create a detailed environment:
+- Semi-circular seating.
+- Stone steps.
+- Beautiful pathway lights.
+- Trees.
+- Warm lanterns.
+- A large movie screen.
+- Beautiful night lighting.
+- Romantic atmosphere.
+
+The couple walks down the steps and sits together.
+
+Vizzy sits beside Raya.
+
+He gently places his arm around her shoulders.
+
+Raya leans against him.
+
+Make the characters look natural and comfortable.
+
+### THE MOVIE SCREEN
+
+The screen lights up.
+
+Play an ORIGINAL one-minute animated romantic short film.
+
+Do not use copyrighted scenes from existing films.
+
+The original animation should show a cute couple:
+- Meeting for the first time.
+- Walking together.
+- Sharing an umbrella.
+- Laughing.
+- Sharing food.
+- Holding hands.
+- Watching the sunset.
+- Looking at stars.
+- Sharing a sweet embrace.
+
+The movie should run for approximately 60 seconds.
+
+Use beautiful cinematic animation, soft music, and warm colours.
+
+This must be a real animated sequence, not a static picture with a countdown.
+
+Keep Vizzy and Raya visible in the foreground while the movie plays.
+
+==================================================
+## 11. SCENE NINE: THE BOUQUET
+==================================================
+
+After the movie ends, Vizzy gets up.
+
+He walks a little away.
+
+He returns with a spectacular bouquet.
+
+### THE BOUQUET DESIGN
+
+This bouquet must be especially beautiful.
+
+Include:
+- Bright yellow sunflowers.
+- Beautiful lavender flowers.
+- Deep royal-blue flowers.
+- Small white filler flowers.
+- Delicate green leaves.
+- Premium royal-blue wrapping.
+- Elegant satin ribbon.
+
+Use detailed 3D flowers with realistic petals and textures.
+
+The bouquet should be visually striking.
+
+Vizzy stands in front of Raya.
+
+Display:
+
+"Raya, I know this isn't a real date..."
+
+Pause.
+
+"But I wanted to give you an evening that feels a little more special."
+
+Then reveal:
+
+"Because you deserve beautiful little moments too."
+
+Show a button:
+
+[ GIVE HER THE FLOWERS ❤️ ]
+
+When clicked:
+- Vizzy offers the bouquet.
+- Raya reaches out.
+- She accepts it.
+- She looks at the flowers.
+- Her face lights up with a genuine smile.
+- She looks at Vizzy.
+- They share a warm hug.
+
+Her four ear piercings and pink cheek blush must remain consistent in this close-up.
+
+This should be the emotional climax.
+
+==================================================
+## 12. FINAL SCENE: A LETTER FOR RAYA
+==================================================
+
+Show the couple sitting together in the amphitheatre.
+
+The bouquet is beside Raya.
+
+The aurora and stars are visible in the background.
+
+Display an elegant handwritten letter.
+
+Title:
+
+"For my favourite girl, Raya."
+
+Letter:
+
+"Dear Raya,
+
+Maybe this wasn't a real road trip.
+
+Maybe there wasn't an actual limousine, a sunflower road, a beautiful viewpoint, or an evening beneath a sky full of stars.
+
+But every little detail here came from one simple thought.
+
+I wanted to spend time with you.
+
+I wanted to make you smile, surprise you, share your favourite chai and donuts, collect little moments, and take you somewhere beautiful.
+
+If distance makes it difficult for us to go on dates, I'll keep finding little ways to bring beautiful dates to you.
+
+And if I had to choose my favourite destination in this entire world, it would never be a place.
+
+It would be you.
+
+Thank you for being part of my little world.
+
+With love,
+Vizzy ❤️"
+
+At the bottom:
+
+"The End? No. Just another beautiful memory."
+
+Add:
+
+[ DRIVE AGAIN WITH ME ❤️ ]
+
+When clicked, restart the complete experience.
+
+Show:
+- Total hearts collected.
+- Journey completion percentage.
+- Date completion.
+- A beautiful final screenshot-style couple pose.
+
+==================================================
+## 13. ADDITIONAL PERSONAL TOUCHES
+==================================================
+
+These details should appear naturally throughout the journey.
+
+1. Raya loves sunflowers. Make them a recurring visual theme.
+
+2. Lavender is one of her favourite colours. Use lavender in the outfit, environmental details, flowers, and visual accents.
+
+3. She loves donuts more than bagels. Make donuts part of the limousine surprise and the roadside stop.
+
+4. Elachi chai is important. Give it a dedicated interactive moment inside the limousine.
+
+5. She loves Range Rover. Include premium Range Rover vehicles in the Bengaluru showroom scenery.
+
+6. Pasta is another favourite. Include a small romantic pasta dinner surprise or a roadside restaurant scene, preferably as an optional stop before the countryside journey.
+
+7. Royal blue is a recurring colour theme. Use it in the bouquet, limousine interior, dress accents, and interface.
+
+8. Include occasional handwritten notes.
+
+9. Make the little moments more important than grand romantic declarations.
+
+10. Keep the relationship experience personal and playful, not excessively dramatic.
+
+==================================================
+## 14. AUDIO AND ATMOSPHERE
+==================================================
+
+Create original or royalty-free background music.
+
+Scene-specific audio:
+
+- Apartment: Soft piano.
+- Limo: Romantic acoustic instrumental.
+- Bengaluru: Gentle upbeat road-trip music.
+- Highway hoarding: Emotional piano transition.
+- Heart game: Playful collection sounds.
+- Sunflower road: Acoustic guitar.
+- Viewpoint: Cinematic ambient music.
+- Aurora: Peaceful atmospheric soundtrack.
+- Amphitheatre: Emotional piano and strings.
+- Bouquet: Romantic instrumental.
+
+Include:
+- Music toggle.
+- Volume control.
+- Ambient sound control.
+- Smooth audio transitions.
+- Road ambience.
+- Metro train ambience.
+- Gentle wind and birds.
+- Shooting-star sound effects.
+- Heart collection sounds.
+
+Never autoplay loud music before user interaction.
+
+==================================================
+## 15. TECHNICAL ARCHITECTURE
+==================================================
+
+Build this as a complete working browser application.
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Three.js.
+- React Three Fiber.
+- Drei.
+- Framer Motion.
+- Tailwind CSS.
+- Appropriate animation and physics libraries.
+
+Create a proper modular architecture.
+
+Suggested components:
+
+- CharacterSystem.
+- ApartmentScene.
+- PhoneCallSequence.
+- LimoScene.
+- LimoInterior.
+- BengaluruRoadScene.
+- MetroEnvironment.
+- HighwayBillboard.
+- HeartCollectionGame.
+- SunflowerRoadScene.
+- RajanisViewpointScene.
+- CompanionMovementSystem.
+- AuroraEnvironment.
+- AmphitheatreScene.
+- RomanticMovieSequence.
+- BouquetAnimation.
+- FinalLetterScene.
+- AudioManager.
+- SceneTransitionManager.
+- ProgressManager.
+
+### Gameplay requirements
+
+- Real 3D character movement.
+- Consistent character models.
+- Smooth animations.
+- Functional camera controls.
+- Collision detection.
+- Three-lane limousine gameplay.
+- Heart collection and scoring.
+- Companion following AI.
+- Interactive objects.
+- Working dialogue interactions.
+- Proper scene transitions.
+- Mobile and desktop support.
+
+### Performance
+
+- Optimise 3D assets.
+- Use efficient lighting.
+- Use instancing for repeated objects.
+- Use texture compression where supported.
+- Optimise shadows.
+- Provide a low-quality graphics setting.
+- Avoid excessive draw calls.
+- Maintain smooth browser performance.
+
+### State and progress
+
+Maintain:
+- Current scene.
+- Character state.
+- Collected hearts.
+- Journey progress.
+- Unlocked interactions.
+- Audio settings.
+
+Persist progress during the session and offer a restart button.
+
+Do not lose the score when transitioning between scenes.
+
+==================================================
+## 16. DEVELOPMENT INSTRUCTIONS
+==================================================
+
+Do not try to create a static visual representation of this idea.
+
+Actually implement the website.
+
+Work incrementally.
+
+PHASE 1:
+Build and test the two characters, apartment, phone call, invitation, and limousine.
+
+PHASE 2:
+Build and test the limousine interior, Bengaluru road, metro, shops, Range Rover showrooms, and highway billboard.
+
+PHASE 3:
+Build and test the heart-collecting game and sunflower road.
+
+PHASE 4:
+Build and test Rajani's Viewpoint, single-player movement, companion AI, and aurora.
+
+PHASE 5:
+Build and test the amphitheatre and one-minute animated movie.
+
+PHASE 6:
+Build and test the bouquet, hug, final letter, and replay.
+
+Do not mark a feature complete until it actually works.
+
+If the complete experience exceeds the available generation or implementation capacity, prioritise the quality and functionality of the current phase, then continue implementing the remaining phases.
+
+Never silently omit an important requested feature.
+
+Use original procedural models or legally usable assets where external assets are necessary.
+
+Do not invent external asset URLs.
+
+If an advanced animation cannot be implemented exactly, create the closest beautiful working alternative rather than displaying a broken placeholder.
+
+==================================================
+## 17. FINAL CREATIVE DIRECTION
+==================================================
+
+The entire experience must feel like one beautifully directed romantic movie in which the player is also the main character.
+
+The following details are NON-NEGOTIABLE:
+
+- The apartment is called DS & Jacks.
+- Raya has exactly four visible ear piercings.
+- Raya has visible pink blush on both cheeks.
+- She wears an elegant frock.
+- Vizzy wears a beautiful formal suit.
+- The limousine must be black and luxurious.
+- Bengaluru Metro must appear above the road.
+- Elachi chai and donuts must be included.
+- Range Rover showroom details must appear.
+- The highway billboard must read exactly: "Rajani, You are my favourite road ❤️❤️"
+- The sunflower and lavender road must be beautiful.
+- The destination must be called Rajani's Viewpoint.
+- The viewpoint must have an animated aurora and shooting stars.
+- Both characters must walk together using ONE player controller.
+- The amphitheatre must have an actual one-minute animated movie.
+- The bouquet must contain sunflowers, lavender, and royal-blue flowers.
+- The final letter must be personal and emotional.
+
+Use a sophisticated colour palette:
+- Midnight blue.
+- Royal blue.
+- Lavender.
+- Warm gold.
+- Soft cream.
+- Sunflower yellow.
+
+Avoid generic pink-heavy romantic templates.
+
+Avoid cheap-looking animations.
+
+Avoid static characters.
+
+Avoid unnecessary UI clutter.
+
+Avoid changing character appearances between scenes.
+
+**MOST IMPORTANT:**
+
+The highway billboard should make Raya smile.
+
+The sunflower road should make her feel special.
+
+The viewpoint should make her feel like she is inside a movie.
+
+The amphitheatre should make her feel like you are sitting beside her.
+
+The bouquet should make her feel loved.
+
+And the final letter should make her understand that every single detail was planned with her in mind.
+
+This isn't just a website.
+
+This is an entire evening Vizzy created for Raya.
+
+**THE LONGEST DRIVE TO YOU.**
+
+One limousine. Two characters. A thousand little moments.
+
+Made with love, by Vizzy. ❤️
